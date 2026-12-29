@@ -7,7 +7,7 @@ export default function PhotoGallery() {
   const [activeIndex, setActiveIndex] = useState(null);
 
   const photos = [
-    ...Array.from({ length: 16 }, (_, index) => ({
+    ...Array.from({ length: 15 }, (_, index) => ({
       src: `/images/gallery/photo${index + 1}.jpg`,
       name: `Abhiraj Sinha Family Photograph ${index + 1}`,
       caption: `Family Photograph ${String(index + 1).padStart(2, "0")}`,
@@ -42,9 +42,9 @@ export default function PhotoGallery() {
 
   const removeUpload = (index) => {
     setUploads((current) => {
-      const upload = current[index - 16];
+      const upload = current[index - 15];
       if (upload) URL.revokeObjectURL(upload.src);
-      return current.filter((_, itemIndex) => itemIndex !== index - 16);
+      return current.filter((_, itemIndex) => itemIndex !== index - 15);
     });
   };
 
