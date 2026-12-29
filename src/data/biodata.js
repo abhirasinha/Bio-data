@@ -1,0 +1,51 @@
+export const biodata = {
+  name: "Abhiraj Sinha",
+  fullName: "Abhiraj Sinha",
+  profession: "Senior Technical Officer",
+  age: "28",
+  height: "5 Feet 9 Inches",
+  location: "New Delhi",
+  birth: {
+    date: "14 March 1998",
+    time: "—",
+    place: "Gaya, Bihar",
+  },
+  personal: [
+    ["Full Name", "Abhiraj Sinha"],
+    ["Date of Birth", "14 March 1998"],
+    ["Birth Place", "Gaya, Bihar"],
+    ["Native Place", "Gaya, Bihar"],
+    ["Current Residence", "New Delhi"],
+    ["Religion", "Hindu"],
+    ["Caste", "Ambastha"],
+    ["Gotra", "Nag"],
+    ["Height", "5 Feet 9 Inches"],
+    ["Complexion", "Fair"],
+  ],
+  education: [
+    {
+      degree: "B.Tech.",
+      field: "Computer Science & Engineering (CSE)",
+      institution: "Pune, Maharashtra",
+      year: "Completed",
+    },
+  ],
+  professional: [
+    ["Designation", "Senior Technical Officer (STO)"],
+    ["Organization", "Indian Institute of Technology Delhi (IIT Delhi)"],
+    ["Department", "Computer Science and Engineering"],
+    ["Workplace", "Hauz Khas, New Delhi, Delhi – 110016"],
+  ],
+  hobbies: [
+    ["Research & Development", "R&D and technical innovation"],
+    ["Academic Research", "Research papers and scholarly writing"],
+    ["Reading", "Reading books and exploring new ideas"],
+    ["Travel", "Travelling and exploring new places"],
+    ["Royal Enfield", "Royal Enfield Bullet riding"],
+    ["Music", "Singing and listening to music"],
+  ],
+  contact: {
+    phones: ["6201757206", "8709880316"],
+    address: "Ramayana Mansion, Mansarovar Colony, Road No. 2, Panthnagar Bypass, Gaya, Bihar – 823001",
+  },
+};
